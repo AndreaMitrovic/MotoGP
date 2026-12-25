@@ -128,7 +128,38 @@ nav a:hover {
     color: #ccc;
     list-style-position: inside;
 }
+.pedro-section {
+    display: flex;
+    align-items: center;
+    gap: 60px;
+    text-align: left;
+    background-color: #111;
+    border-top: 1px solid #2a2a2a;
+}
+.pedro-image, .pedro-info {
+    flex: 1;
+}
+.pedro-image img {
+    width: 100%;
+}
+.pedro-info h2 {
+    margin-top: 15px;
+}
+.pedro-info h3 {
+    color: darkorange;
+    margin-bottom: 20px;
+}
+.pedro-info ul {
+    margin-top: 20px;
+    line-height: 2;
+    color: #ccc;
+    list-style-position: inside;
+}
 
+#gallery {
+    background-color: #191919;
+    border-top: 1px solid #2a2a2a;
+}
 .gallery {
     display: flex;
     gap: 20px;

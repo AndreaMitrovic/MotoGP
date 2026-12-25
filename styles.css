@@ -32,6 +32,9 @@ nav a {
 nav a:hover {
     color: #e32636;
 }
+nav a[href="#pedro"]:hover {
+    color: darkorange;
+}
 
 .hero {
     position: relative;

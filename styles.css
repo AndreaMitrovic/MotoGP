@@ -63,7 +63,7 @@ nav a[href="#pedro"]:hover {
 }
 .hero-text h2 {
     align-items: center;
-    font-size: 65px;
+    font-size: clamp(36px, 8vw, 65px);
     margin: 15px 0;
 }
 
@@ -94,7 +94,7 @@ nav a[href="#pedro"]:hover {
     text-align: center;
 }
 .section h2 {
-    font-size: 35px;
+    font-size: clamp(26px, 5vw, 35px);
     margin-bottom: 25px;
 }
 .section p {

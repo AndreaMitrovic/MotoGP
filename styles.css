@@ -194,10 +194,43 @@ footer {
     color: #888;
 }
 
-@media (min-width: 600px) {
-    .header {grid-area: 1 / span 6;}
-    .menu {grid-area: 2 / span 1;}
-    .content {grid-area: 2 / span 4;}
-    .facts {grid-area: 2 / span 1;}
-    .footer {grid-area: 3 / span 6;}
+@media (max-width: 850px) {
+    header {
+        flex-direction: column;
+        gap: 15px;
+        padding: 20px 5%;
+    }
+    nav {
+        display: flex;
+        flex-wrap: wrap;
+        justify-content: center;
+        gap: 15px;
+    }
+    nav a {
+        margin-left: 0;
+        font-size: 14px;
+    }
+
+    .section {
+        padding: 50px 6%;
+    }
+    .section > img {
+        width: 100%;
+    }
+    .marc-section,
+    .pedro-section {
+        flex-direction: column;
+        gap: 30px;
+        text-align: center;
+    }
+    .marc-info ul,
+    .pedro-info ul {
+        padding-left: 0;
+    }
+
+    .gallery img {
+        flex: 0 0 80%;
+        min-width: 240px;
+        height: 200px;
+    }
 }
